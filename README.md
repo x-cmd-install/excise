@@ -48,12 +48,12 @@ Total: **190,050** lines of code across **468** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-04 | 0 | 3 | 1 | 0 | 0 | 0 |
-| last60d | 2026-10-05 | 2 | 32 | 1 | 0 | 1 | 0 |
-| 90d | 2026-09-05 | 4 | 155 | 1 | 0 | 1 | 0 |
-| last180d | 2026-06-07 | 18 | 223 | 1 | 1 | 1 | 0 |
-| 360d | 2025-12-09 | 18 | 223 | 1 | 1 | 1 | 0 |
-| last720d | 2024-12-14 | 18 | 223 | 1 | 1 | 1 | 281 |
+| 30d | 2026-11-05 | 0 | 3 | 1 | 0 | 0 | 18 |
+| last60d | 2026-10-06 | 2 | 29 | 1 | 0 | 1 | 36 |
+| 90d | 2026-09-06 | 4 | 155 | 1 | 0 | 1 | 176 |
+| last180d | 2026-06-08 | 18 | 223 | 1 | 1 | 1 | 274 |
+| 360d | 2025-12-10 | 18 | 223 | 1 | 1 | 1 | 277 |
+| last720d | 2024-12-15 | 18 | 223 | 1 | 1 | 1 | 281 |
 
 ## Release assets
 
@@ -77,4 +77,4 @@ Install metadata for excise lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261204.yml` · 2026-12-04T03:09:49Z._
+_Snapshot: `data/card/261205.yml` · 2026-12-05T08:31:12Z._
