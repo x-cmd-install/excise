@@ -14,12 +14,12 @@ x install excise
 
 ## Code insight
 
-Total: **190,050** lines of code across **468** files in the top 5 languages.
+Total: **191,336** lines of code across **471** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 183,007 | 3,182 | 15,782 | 352 |
-| Toml | 3,295 | 338 | 623 | 97 |
+| Rust | 184,140 | 3,196 | 15,868 | 353 |
+| Toml | 3,448 | 348 | 650 | 99 |
 | Json | 3,233 | 0 | 0 | 13 |
 | Autoconf | 158 | 7 | 13 | 5 |
 | Bash | 95 | 0 | 3 | 1 |
@@ -33,7 +33,7 @@ Total: **190,050** lines of code across **468** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v1.4.1` (2026-10-09)
-- **Last commit**: 2026-11-16
+- **Last commit**: 2027-01-01
 - **Assets in release**: 8
 
 ## Popularity
@@ -42,18 +42,18 @@ Total: **190,050** lines of code across **468** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 18 · **Merged PRs**: 223 · **Open PRs**: 1 · **Closed issues**: 1 · **Open issues**: 1 · **Commits**: 488
+- **Releases**: 18 · **Merged PRs**: 232 · **Open PRs**: 5 · **Closed issues**: 1 · **Open issues**: 1 · **Commits**: 518
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-01 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-11-01 | 0 | 10 | 1 | 0 | 0 | 20 |
-| 90d | 2026-10-02 | 2 | 49 | 1 | 0 | 1 | 45 |
-| last180d | 2026-07-04 | 18 | 223 | 1 | 1 | 1 | 273 |
-| 360d | 2026-01-05 | 18 | 223 | 1 | 1 | 1 | 277 |
-| last720d | 2025-01-10 | 18 | 223 | 1 | 1 | 1 | 281 |
+| 30d | 2026-12-02 | 0 | 8 | 5 | 0 | 0 | 28 |
+| last60d | 2026-11-02 | 0 | 19 | 5 | 0 | 0 | 50 |
+| 90d | 2026-10-03 | 2 | 56 | 5 | 0 | 1 | 75 |
+| last180d | 2026-07-05 | 18 | 232 | 5 | 1 | 1 | 303 |
+| 360d | 2026-01-06 | 18 | 232 | 5 | 1 | 1 | 307 |
+| last720d | 2025-01-11 | 18 | 232 | 5 | 1 | 1 | 311 |
 
 ## Release assets
 
@@ -77,4 +77,4 @@ Install metadata for excise lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261231.yml` · 2026-12-31T07:40:15Z._
+_Snapshot: `data/card/270101.yml` · 2027-01-01T07:45:03Z._
