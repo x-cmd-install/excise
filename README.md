@@ -14,12 +14,12 @@ x install excise
 
 ## Code insight
 
-Total: **191,336** lines of code across **471** files in the top 5 languages.
+Total: **191,611** lines of code across **471** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 184,140 | 3,196 | 15,868 | 353 |
-| Toml | 3,448 | 348 | 650 | 99 |
+| Rust | 184,409 | 3,200 | 15,890 | 353 |
+| Toml | 3,454 | 353 | 652 | 99 |
 | Json | 3,233 | 0 | 0 | 13 |
 | Autoconf | 158 | 7 | 13 | 5 |
 | Bash | 95 | 0 | 3 | 1 |
@@ -42,18 +42,18 @@ Total: **191,336** lines of code across **471** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 18 · **Merged PRs**: 232 · **Open PRs**: 5 · **Closed issues**: 1 · **Open issues**: 1 · **Commits**: 518
+- **Releases**: 18 · **Merged PRs**: 235 · **Open PRs**: 5 · **Closed issues**: 1 · **Open issues**: 1 · **Commits**: 521
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-02 | 0 | 8 | 5 | 0 | 0 | 28 |
-| last60d | 2026-11-02 | 0 | 19 | 5 | 0 | 0 | 50 |
-| 90d | 2026-10-03 | 2 | 56 | 5 | 0 | 1 | 75 |
-| last180d | 2026-07-05 | 18 | 232 | 5 | 1 | 1 | 303 |
-| 360d | 2026-01-06 | 18 | 232 | 5 | 1 | 1 | 307 |
-| last720d | 2025-01-11 | 18 | 232 | 5 | 1 | 1 | 311 |
+| 30d | 2026-12-03 | 0 | 11 | 5 | 0 | 0 | 31 |
+| last60d | 2026-11-03 | 0 | 22 | 5 | 0 | 0 | 53 |
+| 90d | 2026-10-04 | 2 | 49 | 5 | 0 | 1 | 78 |
+| last180d | 2026-07-06 | 18 | 235 | 5 | 1 | 1 | 306 |
+| 360d | 2026-01-07 | 18 | 235 | 5 | 1 | 1 | 310 |
+| last720d | 2025-01-12 | 18 | 235 | 5 | 1 | 1 | 314 |
 
 ## Release assets
 
@@ -77,4 +77,4 @@ Install metadata for excise lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/270101.yml` · 2027-01-01T07:45:03Z._
+_Snapshot: `data/card/270102.yml` · 2027-01-02T07:34:37Z._
